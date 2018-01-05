@@ -24,7 +24,7 @@ The `IV` is newly generated every time the database is written to the storage an
 
 **Never store `K2'` directly!**
 
-# TODO (target v0.4.0)
+# TODO (release)
 
 - [ ] Heavy testing
 - [ ] Allow the user the change the password when password-based encryption is enabled
