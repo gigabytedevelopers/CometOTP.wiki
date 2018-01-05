@@ -13,27 +13,27 @@ AngelList | CC0-1.0 | | ✅
 Apple | CC0-1.0 | | ✅
 [ArenaNet](https://account.staticwars.com/img/logo-black.74bb0d01.svg) | | | ✅
 [BattleNet / Blizzard](https://visualpharm.com/assets/183/Battle.net-595b40b65ba036ed117d3c21.svg) | | | ✅
-Binance | | | PR97
+Binance | | | ✅
 [Bitbucket](https://github.com/gilbarbara/logos/blob/master/logos/bitbucket.svg) | CC0-1.0 | | ✅
 Bitcoin | CC0-1.0 | | ✅
 Bitstamp | | | 🔶 **(bitmap-only)**
-Bittrex | | | PR97
+Bittrex | | | ✅
 [Bitwarden](https://ncloud.zaclys.com/index.php/s/kb74znzGX10e3Bn) | | | 🔶 **(bitmap-only)**
-Blockchain Info | | | PR97
+Blockchain Info | | | ✅
 Cloudflare | CC0-1.0  | | ✅
 Coinbase | | | ✅
 [Cozycloud](https://ncloud.zaclys.com/index.php/s/B6YH9x2caGPRyPL) | | | ✅
 Digital Ocean | CC0-1.0 | | ✅
 Discord | CC0-1.0 | | ✅
 [Dropbox](https://upload.wikimedia.org/wikipedia/commons/3/3a/Dropbox_Logo_02.svg) | CC0-1.0 | | ✅
-[Email (Generic)](https://upload.wikimedia.org/wikipedia/commons/d/df/Aiga_mail.svg) | | | PR97
+[Email (Generic)](https://upload.wikimedia.org/wikipedia/commons/d/df/Aiga_mail.svg) | | | ✅
 [Facebook](https://github.com/gilbarbara/logos/blob/master/logos/facebook.svg) | CC0-1.0 | | ✅
 [Git](https://github.com/gilbarbara/logos/blob/master/logos/git-icon.svg) | CC0-1.0 | generic | ✅
 [Github](https://github.com/gilbarbara/logos/blob/master/logos/github-icon.svg) | CC0-1.0 | | ✅
 [GitLab](https://github.com/gilbarbara/logos/blob/master/logos/gitlab.svg) | CC0-1.0 | | ✅
 [Google](https://github.com/gilbarbara/logos/blob/master/logos/google-icon.svg) | CC0-1.0 | | ✅
 [Hurricane Electric](https://upload.wikimedia.org/wikipedia/commons/d/d8/Hurricane_Electric_logo.png) | Public Domain | | 🔶 **(bitmap-only)**
-Iconomi | | | PR97
+Iconomi | | | ✅
 IFTTT | CC0-1.0 | | ✅
 [Itch](https://itch.io/static/images/logo-black-new.svg) | | | ✅
 [Kickstarter](https://github.com/gilbarbara/logos/blob/master/logos/kickstarter.svg) | CC0-1.0 | | ✅
@@ -55,7 +55,7 @@ Paypal | CC0-1.0 | | ✅
 [Slack](https://cdn.worldvectorlogo.com/logos/slack-1.svg) | CC0-1.0 | | ✅
 [Steam](https://github.com/gilbarbara/logos/blob/master/logos/steam.svg) | CC0-1.0 | | ✅
 Stripe | CC0-1.0 | | ✅
-[Synology](https://upload.wikimedia.org/wikipedia/commons/4/48/Synology_Logo.svg) | | | PR97
+[Synology](https://upload.wikimedia.org/wikipedia/commons/4/48/Synology_Logo.svg) | | | ✅
 [Teamviewer](https://kaymo75663.i.lithium.com/html/assets/teamviewer.svg) | | | ✅
 Twitch | CC0-1.0 | | ✅
 [Twitter](https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Twitter_bird_logo_2012.svg) | CC0-1.0 | | ✅
