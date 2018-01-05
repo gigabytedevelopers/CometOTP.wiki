@@ -37,15 +37,15 @@ Iconomi | | | ✅
 IFTTT | CC0-1.0 | | ✅
 [Itch](https://itch.io/static/images/logo-black-new.svg) | | | ✅
 [Kickstarter](https://github.com/gilbarbara/logos/blob/master/logos/kickstarter.svg) | CC0-1.0 | | ✅
-Kucoin | | | PR97
+Kucoin | | | ✅
 [LastPass](https://lastpass.com/press-room/) | | | ✅
-Liqui | | | PR97
+Liqui | | | ✅
 Mailgun | CC0-1.0 | | ✅
 [Mastodon](https://ncloud.zaclys.com/index.php/s/EMpJSov2fSIW7TF) | | | ✅
 [Microsoft](https://github.com/gilbarbara/logos/blob/master/logos/microsoft.svg)| CC0-1.0 | only the icon | ✅
 [NAS (Generic)](http://www.webpatashala.com/free-icons/Icons8-Metro-Style-Icons/nas--Icon-13464.html) | CC | |
 [Nextcloud](https://ncloud.zaclys.com/index.php/s/YBL1rJtYlDyxvPL) | | | ✅
-[Nintendo](https://upload.wikimedia.org/wikipedia/commons/b/b3/Nintendo_red_logo.svg) | | | PR97
+[Nintendo](https://upload.wikimedia.org/wikipedia/commons/b/b3/Nintendo_red_logo.svg) | | | ✅
 Origin | | | ✅
 Patroen | | | ✅
 Paypal | CC0-1.0 | | ✅
