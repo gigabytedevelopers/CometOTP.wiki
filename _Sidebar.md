@@ -1,0 +1,1 @@
+![Company Logo](https://raw.githubusercontent.com/gigabytedevelopers/website/master/images/thumbnail.png)
