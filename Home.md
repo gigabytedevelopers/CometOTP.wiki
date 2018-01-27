@@ -1,4 +1,4 @@
-# Welcome to the andOTP wiki!
+# Welcome to the CometOTP wiki!
 
 Here you can
  * check out ways to [migrate from other 2FA Apps to CometOTP](https://github.com/gigabytedevelopers/CometOTP/wiki/Migration)
